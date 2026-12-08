@@ -1,5 +1,5 @@
 team,player,position,scoring_weight,starter,penalty_taker
-Czechia,Matěj Kovář,GK,28.92,1,0
+Czechia,Matěj Kovář,GK,29.28,1,0
 Czechia,David Zima,DF,38.55,1,0
 Czechia,Tomáš Holeš,DF,37.64,0,0
 Czechia,Robin Hranáč,DF,37.76,0,0
@@ -20,7 +20,7 @@ Czechia,Michal Sadílek,MF,65.0,1,0
 Czechia,Tomáš Chorý,FW,92.33,0,0
 Czechia,Jaroslav Zelený,DF,34.15,0,0
 Czechia,David Douděra,DF,36.68,0,0
-Czechia,Tomáš Souček,MF,73.71,1,0
+Czechia,Tomáš Souček,MF,72.6,1,0
 Czechia,Lukáš Horníček,GK,28.52,0,0
 Czechia,Alexandr Sojka,MF,58.7,0,0
 Czechia,Hugo Sochůrek,MF,59.25,0,0
@@ -51,30 +51,30 @@ Mexico,Jesús Gallardo,DF,44.16,1,0
 Mexico,Luis Chávez,MF,66.68,1,0
 Mexico,Roberto Alvarado,FW,100.03,1,0
 Mexico,Brian Gutiérrez,MF,61.76,0,0
-South Africa,Ronwen Williams,GK,30.43,1,0
-South Africa,Thabang Matuludi,DF,32.78,0,0
+South Africa,Ronwen Williams,GK,29.97,1,0
+South Africa,Thabang Matuludi,DF,32.49,0,0
 South Africa,Khulumani Ndamane,DF,33.03,0,0
-South Africa,Teboho Mokoena,MF,67.1,1,0
-South Africa,Thalente Mbatha,MF,60.76,1,0
-South Africa,Aubrey Modiba,DF,39.18,1,0
-South Africa,Oswin Appollis,FW,92.83,1,0
-South Africa,Tshepang Moremi,FW,89.02,0,0
+South Africa,Teboho Mokoena,MF,66.92,1,0
+South Africa,Thalente Mbatha,MF,60.91,1,0
+South Africa,Aubrey Modiba,DF,38.66,1,0
+South Africa,Oswin Appollis,FW,92.95,1,0
+South Africa,Tshepang Moremi,FW,89.13,0,0
 South Africa,Lyle Foster,FW,94.86,1,0
 South Africa,Relebohile Mofokeng,FW,91.72,1,0
 South Africa,Themba Zwane,MF,64.28,1,1
 South Africa,Thapelo Maseko,FW,88.02,0,0
 South Africa,Sphephelo Sithole,MF,38.69,0,0
 South Africa,Mbekezeli Mbokazi,DF,36.91,1,0
-South Africa,Iqraam Rayners,FW,91.01,0,0
+South Africa,Iqraam Rayners,FW,90.47,0,0
 South Africa,Sipho Chaine,GK,24.37,0,0
 South Africa,Evidence Makgopa,FW,91.65,0,0
 South Africa,Samukele Kabini,DF,34.33,0,0
 South Africa,Nkosinathi Sibisi,DF,35.35,0,0
 South Africa,Khuliso Mudau,DF,36.59,1,0
 South Africa,Ime Okon,DF,35.09,0,0
-South Africa,Ricardo Goss,GK,22.06,0,0
+South Africa,Ricardo Goss,GK,21.52,0,0
 South Africa,Jayden Adams,MF,59.4,0,0
-South Africa,Olwethu Makhanya,DF,35.57,1,0
+South Africa,Olwethu Makhanya,DF,36.22,1,0
 South Africa,Kamogelo Sebelebele,FW,87.78,0,0
 South Africa,Bradley Cross,DF,32.24,0,0
 Korea Republic,Kim Seung-gyu,GK,10.9,1,0
@@ -122,7 +122,7 @@ Bosnia and Herzegovina,Amir Hadžiahmetović,MF,63.79,1,0
 Bosnia and Herzegovina,Dženis Burnić,MF,59.59,0,0
 Bosnia and Herzegovina,Nikola Katić,DF,35.78,0,0
 Bosnia and Herzegovina,Kerim Alajbegović,FW,94.03,1,0
-Bosnia and Herzegovina,Esmir Bajraktarević,FW,92.91,0,0
+Bosnia and Herzegovina,Esmir Bajraktarević,FW,93.33,0,0
 Bosnia and Herzegovina,Stjepan Radeljić,DF,34.38,0,0
 Bosnia and Herzegovina,Martin Zlomislić,GK,24.6,0,0
 Bosnia and Herzegovina,Haris Tabaković,FW,90.88,0,0
@@ -139,7 +139,7 @@ Canada,Stephen Eustáquio,MF,67.82,1,0
 Canada,Ismaël Koné,MF,68.12,1,0
 Canada,Cyle Larin,FW,102.34,1,0
 Canada,Jonathan David,FW,106.59,1,1
-Canada,Liam Millar,MF,64.99,1,0
+Canada,Liam Millar,MF,65.28,1,0
 Canada,Tani Oluwaseyi,FW,93.46,0,0
 Canada,Derek Cornelius,DF,39.25,0,0
 Canada,Jacob Shaffelburg,MF,63.77,0,0
@@ -151,42 +151,42 @@ Canada,Alphonso Davies,DF,48.76,1,0
 Canada,Ali Ahmed,FW,92.79,0,0
 Canada,Jonathan Osorio,MF,69.27,1,0
 Canada,Richie Laryea,DF,41.62,1,0
-Canada,Niko Sigur,DF,37.14,0,0
+Canada,Niko Sigur,DF,37.5,0,0
 Canada,Promise David,FW,93.54,0,0
 Canada,Nathan Saliba,MF,63.76,0,0
 Canada,Jayden Nelson,FW,90.35,0,0
 Qatar,Mahmud Abunada,GK,1.74,0,0
 Qatar,Pedro Miguel,DF,39.66,1,0
 Qatar,Lucas Mendes,DF,33.76,1,0
-Qatar,Issa Laye,DF,30.04,0,0
-Qatar,Jassem Gaber,DF,35.19,1,0
+Qatar,Issa Laye,DF,30.69,0,0
+Qatar,Jassem Gaber,DF,35.02,1,0
 Qatar,Abdulaziz Hatem,MF,47.38,0,0
-Qatar,Ahmed Alaaeldin,FW,94.76,0,0
-Qatar,Edmilson Junior,FW,90.04,0,0
+Qatar,Ahmed Alaaeldin,FW,94.62,0,0
+Qatar,Edmilson Junior,FW,89.75,0,0
 Qatar,Mohammed Muntari,FW,94.89,0,0
-Qatar,Hassan Al-Haydos,FW,99.59,1,0
+Qatar,Hassan Al-Haydos,FW,99.45,1,0
 Qatar,Akram Afif,FW,104.85,1,0
-Qatar,Karim Boudiaf,MF,65.35,1,0
-Qatar,Ayoub Al-Oui,DF,31.29,0,0
+Qatar,Karim Boudiaf,MF,65.11,1,0
+Qatar,Ayoub Al-Oui,DF,31.18,0,0
 Qatar,Homam Ahmed,DF,19.09,0,0
-Qatar,Yusuf Abdurisag,FW,90.26,0,0
+Qatar,Yusuf Abdurisag,FW,90.11,0,0
 Qatar,Boualem Khoukhi,DF,43.94,1,0
-Qatar,Ahmed Al-Ganehi,MF,57.84,1,0
-Qatar,Sultan Al-Brake,DF,32.29,0,0
-Qatar,Almoez Ali,FW,102.98,1,1
+Qatar,Ahmed Al-Ganehi,MF,57.67,1,0
+Qatar,Sultan Al-Brake,DF,32.42,0,0
+Qatar,Almoez Ali,FW,102.85,1,1
 Qatar,Ahmed Fathy,MF,40.94,0,0
-Qatar,Salah Zakaria,GK,22.64,0,0
+Qatar,Salah Zakaria,GK,22.83,0,0
 Qatar,Meshaal Barsham,GK,28.98,1,0
-Qatar,Assim Madibo,MF,61.75,1,0
+Qatar,Assim Madibo,MF,61.5,1,0
 Qatar,Tahsin Jamshid,FW,65.37,0,0
 Qatar,Al-Hashmi Al-Hussain,DF,30.89,0,0
-Qatar,Mohamed Manai,FW,87.25,0,0
+Qatar,Mohamed Manai,FW,86.89,0,0
 Switzerland,Gregor Kobel,GK,31.62,1,0
 Switzerland,Miro Muheim,DF,35.93,0,0
 Switzerland,Silvan Widmer,DF,40.31,0,0
 Switzerland,Nico Elvedi,DF,45.06,1,0
 Switzerland,Manuel Akanji,DF,47.45,1,0
-Switzerland,Denis Zakaria,MF,70.99,1,0
+Switzerland,Denis Zakaria,MF,70.79,1,0
 Switzerland,Breel Embolo,FW,104.44,1,1
 Switzerland,Remo Freuler,MF,70.96,1,0
 Switzerland,Johan Manzambi,MF,65.54,0,0
@@ -243,8 +243,8 @@ Haiti,Derrick Etienne Jr.,FW,94.1,1,0
 Haiti,Martin Expérience,DF,33.61,0,0
 Haiti,Duckens Nazon,FW,101.16,1,1
 Haiti,Jean-Ricner Bellegarde,MF,62.79,1,0
-Haiti,Louicius Deedson,FW,92.66,0,0
-Haiti,Alexandre Pierre,GK,23.99,0,0
+Haiti,Louicius Deedson,FW,92.36,0,0
+Haiti,Alexandre Pierre,GK,23.63,0,0
 Haiti,Duke Lacroix,DF,31.09,0,0
 Haiti,Garven Metusala,DF,31.52,0,0
 Haiti,Ruben Providence,FW,87.89,0,0
@@ -273,8 +273,8 @@ Morocco,Ismael Saibari,MF,68.76,1,0
 Morocco,Munir Mohamedi,GK,7.44,0,0
 Morocco,Zakaria El Ouahdi,DF,37.02,0,0
 Morocco,Issa Diop,DF,36.3,0,0
-Morocco,Samir El Mourabet,MF,62.56,0,0
-Morocco,Gessime Yassine,MF,62.41,0,0
+Morocco,Samir El Mourabet,MF,62.41,0,0
+Morocco,Gessime Yassine,MF,63.06,0,0
 Morocco,Amine Sbaï,FW,90.23,0,0
 Morocco,Chadi Riad,DF,37.42,1,0
 Morocco,Youssef Belammari,DF,34.64,0,0
@@ -296,7 +296,7 @@ Scotland,Tyler Fletcher,MF,58.01,0,0
 Scotland,Lyndon Dykes,FW,94.36,1,0
 Scotland,Ché Adams,FW,97.18,1,0
 Scotland,Ryan Christie,MF,71.11,1,0
-Scotland,Liam Kelly,GK,23.13,0,0
+Scotland,Liam Kelly,GK,22.92,0,0
 Scotland,Jack Hendry,DF,38.96,1,0
 Scotland,Ross Stewart,FW,88.96,0,0
 Scotland,John Souttar,DF,36.65,0,0
@@ -328,7 +328,7 @@ Australia,Cammy Devlin,MF,58.85,0,0
 Australia,Kai Trewin,DF,33.8,0,0
 Australia,Aziz Behich,DF,40.47,1,0
 Australia,Nestory Irankunda,FW,93.95,1,0
-Australia,Patrick Beach,GK,24.47,0,0
+Australia,Patrick Beach,GK,24.01,0,0
 Australia,Harry Souttar,DF,41.3,1,0
 Australia,Cristian Volpato,FW,90.93,0,0
 Australia,Cameron Burgess,DF,36.11,0,0
@@ -348,7 +348,7 @@ Paraguay,Diego Gómez,MF,66.21,1,0
 Paraguay,Antonio Sanabria,FW,94.9,1,0
 Paraguay,Miguel Almirón,MF,71.89,1,1
 Paraguay,Maurício,MF,62.12,0,0
-Paraguay,Orlando Gill,GK,27.09,1,0
+Paraguay,Orlando Gill,GK,26.73,1,0
 Paraguay,José Canale,DF,33.63,0,0
 Paraguay,Andrés Cubas,MF,63.61,1,0
 Paraguay,Gustavo Gómez,DF,44.92,1,0
@@ -358,7 +358,7 @@ Paraguay,Álex Arce,FW,91.11,0,0
 Paraguay,Julio Enciso,FW,97.04,1,0
 Paraguay,Braian Ojeda,MF,61.23,0,0
 Paraguay,Gabriel Ávalos,FW,89.76,0,0
-Paraguay,Gastón Olveira,GK,22.13,0,0
+Paraguay,Gastón Olveira,GK,21.96,0,0
 Paraguay,Matías Galarza,MF,61.87,0,0
 Paraguay,Gustavo Caballero,MF,57.59,0,0
 Paraguay,Isidro Pitta,FW,90.96,0,0
@@ -416,23 +416,23 @@ USA,Matt Freese,GK,26.08,0,0
 USA,Chris Brady,GK,24.71,0,0
 USA,Alejandro Zendejas,FW,66.99,0,0
 Curacao,Eloy Room,GK,28.87,1,0
-Curacao,Shurandy Sambo,DF,33.53,0,0
+Curacao,Shurandy Sambo,DF,33.11,0,0
 Curacao,Juriën Gaari,DF,38.09,1,0
 Curacao,Roshon van Eijma,DF,34.24,0,0
-Curacao,Sherel Floranus,DF,35.23,1,0
+Curacao,Sherel Floranus,DF,35.01,0,0
 Curacao,Godfried Roemeratoe,MF,59.13,0,0
 Curacao,Juninho Bacuna,MF,67.21,1,0
-Curacao,Livano Comenencia,MF,60.04,0,0
+Curacao,Livano Comenencia,MF,60.04,1,0
 Curacao,Jürgen Locadia,FW,86.28,0,0
 Curacao,Leandro Bacuna,MF,67.05,1,1
 Curacao,Jeremy Antonisse,FW,90.62,1,0
 Curacao,Sontje Hansen,FW,89.99,0,0
 Curacao,Tyrese Noslin,FW,87.65,0,0
 Curacao,Kenji Gorré,FW,91.77,1,0
-Curacao,Ar'jany Martha,MF,58.11,0,0
+Curacao,Ar'jany Martha,MF,58.32,0,0
 Curacao,Jearl Margaritha,FW,91.42,1,0
 Curacao,Brandley Kuwas,FW,89.49,0,0
-Curacao,Armando Obispo,DF,35.73,1,0
+Curacao,Armando Obispo,DF,36.09,1,0
 Curacao,Gervane Kastaneer,FW,89.48,0,0
 Curacao,Joshua Brenet,DF,34.22,0,0
 Curacao,Tahith Chong,MF,60.54,1,0
@@ -504,7 +504,7 @@ Cote d'Ivoire,Franck Kessié,MF,74.37,1,1
 Cote d'Ivoire,Ange-Yoan Bonny,FW,92.93,0,0
 Cote d'Ivoire,Simon Adingra,FW,96.3,0,0
 Cote d'Ivoire,Yan Diomande,FW,96.41,1,0
-Cote d'Ivoire,Elye Wahi,FW,91.99,0,0
+Cote d'Ivoire,Elye Wahi,FW,92.52,0,0
 Cote d'Ivoire,Christopher Opéri,DF,35.82,0,0
 Cote d'Ivoire,Oumar Diakité,FW,94.18,0,0
 Cote d'Ivoire,Amad Diallo,FW,96.33,1,0
@@ -534,7 +534,7 @@ Japan,Keisuke Ōsako,GK,25.59,0,0
 Japan,Keito Nakamura,MF,66.44,0,0
 Japan,Junya Itō,MF,70.79,1,0
 Japan,Daichi Kamada,MF,69.57,1,0
-Japan,Tsuyoshi Watanabe,DF,36.81,0,0
+Japan,Tsuyoshi Watanabe,DF,36.35,0,0
 Japan,Yuito Suzuki,MF,63.19,0,0
 Japan,Ayase Ueda,FW,98.54,1,1
 Japan,Kōki Ogawa,FW,91.5,0,0
@@ -543,7 +543,7 @@ Japan,Hiroki Itō,DF,39.94,1,0
 Japan,Takehiro Tomiyasu,DF,40.24,1,0
 Japan,Tomoki Hayakawa,GK,24.72,0,0
 Japan,Kaishū Sano,MF,64.63,0,0
-Japan,Junnosuke Suzuki,DF,34.87,0,0
+Japan,Junnosuke Suzuki,DF,34.72,0,0
 Japan,Kento Shiogai,FW,90.69,0,0
 Netherlands,Bart Verbruggen,GK,32.61,1,0
 Netherlands,Lutsharel Geertruida,DF,39.51,0,0
@@ -580,11 +580,11 @@ Sweden,Herman Johansson,DF,33.43,0,0
 Sweden,Lucas Bergvall,MF,64.05,1,0
 Sweden,Daniel Svensson,DF,38.68,1,0
 Sweden,Alexander Isak,FW,103.68,1,0
-Sweden,Benjamin Nygren,MF,63.38,0,0
+Sweden,Benjamin Nygren,MF,63.59,0,0
 Sweden,Anthony Elanga,FW,97.29,1,0
 Sweden,Viktor Johansson,GK,28.83,1,0
 Sweden,Ken Sema,MF,61.97,0,0
-Sweden,Hjalmar Ekdal,DF,36.3,0,0
+Sweden,Hjalmar Ekdal,DF,35.95,0,0
 Sweden,Carl Starfelt,DF,36.75,0,0
 Sweden,Jesper Karlström,MF,62.43,0,0
 Sweden,Viktor Gyökeres,FW,100.19,1,1
@@ -599,7 +599,7 @@ Sweden,Gustaf Nilsson,FW,89.81,0,0
 Sweden,Taha Ali,FW,88.01,0,0
 Tunisia,Mouhib Chamakh,GK,1.37,0,0
 Tunisia,Ali Abdi,DF,40.49,1,1
-Tunisia,Montassar Talbi,DF,44.27,1,0
+Tunisia,Montassar Talbi,DF,44.62,1,0
 Tunisia,Omar Rekik,DF,31.75,0,0
 Tunisia,Adem Arous,DF,34.58,0,0
 Tunisia,Dylan Bronn,DF,38.18,1,0
@@ -610,7 +610,7 @@ Tunisia,Hannibal Mejbri,MF,40.79,0,0
 Tunisia,Ismaël Gharbi,MF,62.25,1,0
 Tunisia,Mortadha Ben Ouanes,DF,34.99,0,0
 Tunisia,Rani Khedira,MF,58.6,0,0
-Tunisia,Khalil Ayari,MF,58.72,0,0
+Tunisia,Khalil Ayari,MF,59.37,0,0
 Tunisia,Mohamed Belhadj Mahmoud,MF,59.34,0,0
 Tunisia,Aymen Dahmen,GK,27.34,1,0
 Tunisia,Ellyes Skhiri,MF,70.49,1,0
@@ -647,7 +647,7 @@ Belgium,Timothy Castagne,DF,43.69,1,0
 Belgium,Alexis Saelemaekers,MF,65.33,0,0
 Belgium,Nicolas Raskin,MF,63.51,0,0
 Belgium,Amadou Onana,MF,67.03,1,0
-Belgium,Nathan Ngoy,DF,37.77,0,0
+Belgium,Nathan Ngoy,DF,38.52,0,0
 Belgium,Matias Fernandez-Pardo,FW,93.06,0,0
 Egypt,Mohamed El Shenawy,GK,31.06,1,0
 Egypt,Yasser Ibrahim,DF,32.38,0,0
@@ -660,7 +660,7 @@ Egypt,Emam Ashour,MF,62.93,1,0
 Egypt,Hamza Abdelkarim,FW,90.69,0,0
 Egypt,Mohamed Salah,FW,106.05,1,1
 Egypt,Mostafa Ziko,MF,58.76,0,0
-Egypt,Haissem Hassan,FW,90.94,0,0
+Egypt,Haissem Hassan,FW,90.73,0,0
 Egypt,Ahmed Fatouh,DF,37.17,1,0
 Egypt,Hamdy Fathy,MF,66.53,1,0
 Egypt,Karim Hafez,DF,32.87,0,0
@@ -668,7 +668,7 @@ Egypt,El Mahdy Soliman,GK,1.0,0,0
 Egypt,Mohanad Lasheen,MF,61.72,1,0
 Egypt,Nabil Emad,MF,36.48,0,0
 Egypt,Marwan Attia,MF,39.43,0,0
-Egypt,Ibrahim Adel,FW,91.58,0,0
+Egypt,Ibrahim Adel,FW,92.23,0,0
 Egypt,Mahmoud Saber,MF,60.14,0,0
 Egypt,Omar Marmoush,FW,100.98,1,0
 Egypt,Mostafa Shobeir,GK,2.11,0,0
@@ -712,7 +712,7 @@ New Zealand,Marko Stamenić,MF,64.38,1,0
 New Zealand,Chris Wood,FW,103.74,1,1
 New Zealand,Sarpreet Singh,MF,60.15,0,0
 New Zealand,Elijah Just,MF,66.05,1,0
-New Zealand,Alex Paulsen,GK,23.0,0,0
+New Zealand,Alex Paulsen,GK,23.54,0,0
 New Zealand,Liberato Cacace,DF,38.39,1,0
 New Zealand,Alex Rufer,MF,59.52,0,0
 New Zealand,Nando Pijnaker,DF,33.74,0,0
@@ -721,7 +721,7 @@ New Zealand,Kosta Barbarouses,FW,95.88,1,0
 New Zealand,Ben Waine,FW,90.64,0,0
 New Zealand,Ben Old,MF,61.48,0,0
 New Zealand,Callum McCowatt,MF,63.74,1,0
-New Zealand,Jesse Randall,FW,88.38,0,0
+New Zealand,Jesse Randall,FW,89.39,0,0
 New Zealand,Michael Woud,GK,22.39,0,0
 New Zealand,Ryan Thomas,MF,60.2,0,0
 New Zealand,Callan Elliot,DF,32.2,0,0
@@ -736,7 +736,7 @@ Cabo Verde,Kevin Pina,MF,64.21,1,0
 Cabo Verde,Jovane Cabral,MF,61.38,0,0
 Cabo Verde,João Paulo,MF,62.42,0,0
 Cabo Verde,Gilson Benchimol,FW,90.78,1,0
-Cabo Verde,Jamiro Monteiro,MF,64.36,1,0
+Cabo Verde,Jamiro Monteiro,MF,64.23,1,0
 Cabo Verde,Garry Rodrigues,MF,64.99,1,0
 Cabo Verde,Márcio Rosa,GK,22.8,0,0
 Cabo Verde,Sidny Lopes Cabral,DF,37.84,1,0
@@ -870,14 +870,14 @@ Iraq,Mohanad Ali,FW,99.79,1,0
 Iraq,Ahmed Qasem,FW,89.49,0,0
 Iraq,Jalal Hassan,GK,30.8,1,0
 Iraq,Ali Yousif,FW,85.54,0,0
-Iraq,Zidane Iqbal,MF,60.66,1,0
+Iraq,Zidane Iqbal,MF,62.13,1,0
 Iraq,Ahmed Maknzi,DF,31.71,0,0
 Iraq,Amir Al-Ammari,MF,63.75,1,0
 Iraq,Ali Jasim,FW,90.72,0,0
 Iraq,Aymen Hussein,FW,99.79,1,1
 Iraq,Kevin Yakob,MF,57.97,0,0
 Iraq,Aimar Sher,MF,58.63,0,0
-Iraq,Marko Farji,FW,89.45,0,0
+Iraq,Marko Farji,FW,89.25,0,0
 Iraq,Ahmed Basil,GK,2.98,0,0
 Iraq,Merchas Doski,DF,37.03,1,0
 Iraq,Zaid Ismail,MF,56.75,0,0
@@ -895,7 +895,7 @@ Norway,Erling Haaland,FW,106.44,1,1
 Norway,Martin Ødegaard,MF,73.67,1,0
 Norway,Jørgen Strand Larsen,FW,97.26,1,0
 Norway,Sander Tangvik,GK,24.58,0,0
-Norway,Egil Selvik,GK,24.63,0,0
+Norway,Egil Selvik,GK,25.74,0,0
 Norway,Fredrik Aursnes,MF,64.4,0,0
 Norway,Fredrik André Bjørkan,DF,12.82,0,0
 Norway,Marcus Holmgren Pedersen,DF,13.96,0,0
@@ -909,7 +909,7 @@ Norway,Jens Petter Hauge,MF,63.18,0,0
 Norway,Sondre Langås,DF,34.71,0,0
 Norway,Henrik Falchener,DF,35.11,0,0
 Norway,Julian Ryerson,DF,42.82,1,0
-Senegal,Yehvann Diouf,GK,26.48,0,0
+Senegal,Yehvann Diouf,GK,26.69,0,0
 Senegal,Mamadou Sarr,DF,38.06,0,0
 Senegal,Kalidou Koulibaly,DF,44.88,1,0
 Senegal,Abdoulaye Seck,DF,34.64,0,0
@@ -927,7 +927,7 @@ Senegal,Krépin Diatta,DF,43.11,1,0
 Senegal,Édouard Mendy,GK,32.51,1,0
 Senegal,Pape Matar Sarr,MF,68.41,1,0
 Senegal,Ismaïla Sarr,FW,105.37,1,0
-Senegal,Moussa Niakhaté,DF,40.41,0,0
+Senegal,Moussa Niakhaté,DF,40.3,0,0
 Senegal,Ibrahim Mbaye,FW,95.13,0,0
 Senegal,Habib Diarra,MF,66.31,0,0
 Senegal,Bara Sapoko Ndiaye,MF,59.46,0,0
@@ -943,9 +943,9 @@ Algeria,Zineddine Belaïd,DF,35.51,0,0
 Algeria,Ramiz Zerrouki,MF,67.35,1,0
 Algeria,Riyad Mahrez,FW,104.09,1,1
 Algeria,Houssem Aouar,MF,64.52,0,0
-Algeria,Amine Gouiri,FW,96.69,1,0
+Algeria,Amine Gouiri,FW,97.16,1,0
 Algeria,Farès Chaïbi,MF,65.96,1,0
-Algeria,Anis Hadj Moussa,FW,94.57,0,0
+Algeria,Anis Hadj Moussa,FW,94.78,0,0
 Algeria,Nadhir Benbouali,FW,88.03,0,0
 Algeria,Jaouen Hadjam,DF,38.14,0,0
 Algeria,Hicham Boudaoui,MF,65.3,0,0
@@ -953,17 +953,17 @@ Algeria,Rayan Aït-Nouri,DF,41.74,1,0
 Algeria,Oussama Benbot,GK,1.62,0,0
 Algeria,Rafik Belghali,DF,37.07,0,0
 Algeria,Mohamed Amoura,FW,100.17,1,0
-Algeria,Nabil Bentaleb,MF,68.3,1,0
+Algeria,Nabil Bentaleb,MF,68.11,1,0
 Algeria,Adil Boulbina,FW,91.13,0,0
 Algeria,Ramy Bensebaini,DF,47.16,1,0
 Algeria,Ibrahim Maza,MF,65.93,1,0
 Algeria,Luca Zidane,GK,23.98,1,0
-Algeria,Yacine Titraoui,MF,61.25,0,0
+Algeria,Yacine Titraoui,MF,61.42,0,0
 Algeria,Farès Ghedjemis,FW,91.35,0,0
 Algeria,Samir Chergui,DF,34.5,0,0
 Argentina,Juan Musso,GK,25.37,0,0
 Argentina,Marcos Senesi,DF,37.64,0,0
-Argentina,Nicolás Tagliafico,DF,43.97,1,0
+Argentina,Nicolás Tagliafico,DF,43.51,0,0
 Argentina,Gonzalo Montiel,DF,39.8,0,0
 Argentina,Leandro Paredes,MF,70.35,1,0
 Argentina,Lisandro Martínez,DF,41.9,0,0
@@ -979,7 +979,7 @@ Argentina,Nicolás González,MF,42.66,0,0
 Argentina,Thiago Almada,FW,94.54,0,0
 Argentina,Giuliano Simeone,FW,94.89,0,0
 Argentina,Nico Paz,FW,95.38,0,0
-Argentina,Nicolás Otamendi,DF,43.82,0,0
+Argentina,Nicolás Otamendi,DF,43.82,1,0
 Argentina,Alexis Mac Allister,MF,70.96,1,0
 Argentina,José Manuel López,FW,93.18,0,0
 Argentina,Lautaro Martínez,FW,108.26,1,0
@@ -1021,7 +1021,7 @@ Jordan,Yazan Al-Arab,DF,42.69,1,0
 Jordan,Amer Jamous,MF,58.58,0,0
 Jordan,Mohammad Abu Zrayq,FW,92.26,1,0
 Jordan,Noor Al-Rawabdeh,MF,65.1,1,0
-Jordan,Ali Olwan,FW,98.66,1,1
+Jordan,Ali Olwan,FW,98.44,1,1
 Jordan,Musa Al-Taamari,FW,77.99,0,0
 Jordan,Odeh Al-Fakhouri,FW,66.37,0,0
 Jordan,Nour Bani Attiah,GK,1.62,0,0
@@ -1070,7 +1070,7 @@ Congo DR,Aaron Wan-Bissaka,DF,37.94,1,0
 Congo DR,Steve Kapuadi,DF,34.08,0,0
 Congo DR,Axel Tuanzebe,DF,36.65,0,0
 Congo DR,Dylan Batubinsika,DF,33.26,0,0
-Congo DR,Ngal'ayel Mukau,MF,63.19,0,0
+Congo DR,Ngal'ayel Mukau,MF,63.48,1,0
 Congo DR,Nathanaël Mbuku,MF,61.03,0,0
 Congo DR,Samuel Moutoussamy,MF,64.59,1,0
 Congo DR,Brian Cipenga,FW,89.87,0,0
@@ -1083,7 +1083,7 @@ Congo DR,Aaron Tshibola,MF,56.41,0,0
 Congo DR,Timothy Fayulu,GK,23.13,0,0
 Congo DR,Cédric Bakambu,FW,98.48,1,1
 Congo DR,Charles Pickel,MF,63.02,0,0
-Congo DR,Fiston Mayele,FW,93.41,1,0
+Congo DR,Fiston Mayele,FW,93.41,0,0
 Congo DR,Yoane Wissa,FW,98.13,1,0
 Congo DR,Matthieu Epolo,GK,26.93,1,0
 Congo DR,Chancel Mbemba,DF,44.7,1,0
@@ -1154,9 +1154,9 @@ Croatia,Mateo Kovačić,MF,71.83,1,0
 Croatia,Andrej Kramarić,FW,102.98,1,0
 Croatia,Luka Modrić,MF,73.52,1,0
 Croatia,Ante Budimir,FW,94.24,0,0
-Croatia,Ivor Pandur,GK,25.85,0,0
+Croatia,Ivor Pandur,GK,26.23,0,0
 Croatia,Nikola Vlašić,MF,70.85,1,0
-Croatia,Ivan Perišić,FW,101.81,1,1
+Croatia,Ivan Perišić,FW,101.52,1,1
 Croatia,Mario Pašalić,MF,72.59,1,0
 Croatia,Martin Baturina,MF,66.11,1,0
 Croatia,Petar Sučić,MF,65.54,0,0
@@ -1203,7 +1203,7 @@ Ghana,Thomas Partey,MF,68.66,1,0
 Ghana,Abdul Mumin,DF,34.5,0,0
 Ghana,Abdul Fatawu,FW,95.99,1,0
 Ghana,Kwasi Sibo,MF,58.65,0,0
-Ghana,Jordan Ayew,FW,100.82,1,1
+Ghana,Jordan Ayew,FW,99.92,1,1
 Ghana,Brandon Thomas-Asante,FW,92.68,0,0
 Ghana,Antoine Semenyo,MF,69.02,1,0
 Ghana,Joseph Anang,GK,21.56,0,0
@@ -1214,7 +1214,7 @@ Ghana,Benjamin Asare,GK,21.9,0,0
 Ghana,Abdul Rahman Baba,DF,39.76,1,0
 Ghana,Jerome Opoku,DF,36.82,1,0
 Ghana,Iñaki Williams,FW,93.92,0,0
-Ghana,Augustine Boakye,MF,59.99,0,0
+Ghana,Augustine Boakye,MF,60.45,0,0
 Ghana,Kojo Peprah Oppong,DF,36.3,0,0
 Ghana,Kamaldeen Sulemana,FW,95.25,1,0
 Ghana,Derrick Luckassen,DF,32.24,0,0
