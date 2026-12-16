@@ -1,10 +1,10 @@
 {
-  "run_id": "abb0c56dac3246728610469c5142a3b8",
+  "run_id": "f1d73739376945709ab2f699a9a0a6e9",
   "mode": "apply",
-  "created_at": "2026-12-16T09:55:12.697539Z",
+  "created_at": "2026-12-16T19:55:54.214084Z",
   "observations_before": {
     "live_state_exists": true,
-    "live_state_updated_at": "2026-12-15T22:16:03.058493+00:00",
+    "live_state_updated_at": "2026-12-16T09:54:33.199598+00:00",
     "completed_matches": 104,
     "current_matches": 104,
     "live_matches": 0,
@@ -22,7 +22,7 @@
     "provider_key_configured": false,
     "event_feed_configured": false,
     "sportmonks_configured": false,
-    "generated_at": "2026-12-16T09:54:32.861149Z"
+    "generated_at": "2026-12-16T19:55:09.073922Z"
   },
   "plan": [
     {
@@ -118,8 +118,8 @@
     {
       "tool_id": "official_fifa_scores",
       "status": "success",
-      "started_at": "2026-12-16T09:54:32.861257Z",
-      "finished_at": "2026-12-16T09:55:11.104257Z",
+      "started_at": "2026-12-16T19:55:09.074045Z",
+      "finished_at": "2026-12-16T19:55:52.286319Z",
       "message": "Tournament autopilot completed.",
       "metrics": {
         "observed_matches": 104,
@@ -351,55 +351,55 @@
     {
       "tool_id": "provider_scores",
       "status": "skipped",
-      "started_at": "2026-12-16T09:55:11.104279Z",
-      "finished_at": "2026-12-16T09:55:11.104280Z",
+      "started_at": "2026-12-16T19:55:52.286342Z",
+      "finished_at": "2026-12-16T19:55:52.286344Z",
       "message": "Skipped unless include_provider is enabled and BALLDONTLIE_API_KEY is configured.",
       "metrics": {}
     },
     {
       "tool_id": "live_event_feed",
       "status": "skipped",
-      "started_at": "2026-12-16T09:55:11.104291Z",
-      "finished_at": "2026-12-16T09:55:11.104292Z",
+      "started_at": "2026-12-16T19:55:52.286357Z",
+      "finished_at": "2026-12-16T19:55:52.286358Z",
       "message": "Skipped unless a live event feed URL is configured.",
       "metrics": {}
     },
     {
       "tool_id": "lineups_and_squads",
       "status": "success",
-      "started_at": "2026-12-16T09:55:11.104298Z",
-      "finished_at": "2026-12-16T09:55:12.277840Z",
+      "started_at": "2026-12-16T19:55:52.286365Z",
+      "finished_at": "2026-12-16T19:55:53.693043Z",
       "message": "Skipped: Set SPORTMONKS_API_TOKEN in .env to sync observed lineups and availability.\nOfficial squad players: 1248\nTeams: 48\nMarket-value matches: 1161/1248\nSaved /home/runner/work/worldcup2026/worldcup2026/data/worldcup_squads.csv\nSaved /home/runner/work/worldcup2026/worldcup2026/data/squad_features.csv\nSaved /home/runner/work/worldcup2026/worldcup2026/data/player_match_stats.csv\nSaved /home/runner/work/worldcup2026/worldcup2026/data/player_match_team_features.csv\nUpdated /home/runner/work/worldcup2026/worldcup2026/data/player_candidates.csv\nNormalized actual lineup starters: 0\nDerived lineup delta signals: 0\nData-quality issues: 1",
       "metrics": {}
     },
     {
       "tool_id": "postmatch_player_data",
       "status": "success",
-      "started_at": "2026-12-16T09:55:12.277884Z",
-      "finished_at": "2026-12-16T09:55:12.486576Z",
+      "started_at": "2026-12-16T19:55:53.693085Z",
+      "finished_at": "2026-12-16T19:55:53.954676Z",
       "message": "Post-match player data: 16 player match rows, 16 player ratings, 16 form signals, 36 role vectors, 2 live team overlays (0 issues).",
       "metrics": {}
     },
     {
       "tool_id": "manager_observations",
       "status": "success",
-      "started_at": "2026-12-16T09:55:12.486622Z",
-      "finished_at": "2026-12-16T09:55:12.690052Z",
+      "started_at": "2026-12-16T19:55:53.954715Z",
+      "finished_at": "2026-12-16T19:55:54.205573Z",
       "message": "Manager observations: 208\nFormation prediction signals: 48",
       "metrics": {}
     },
     {
       "tool_id": "verification",
       "status": "skipped",
-      "started_at": "2026-12-16T09:55:12.690098Z",
-      "finished_at": "2026-12-16T09:55:12.690099Z",
+      "started_at": "2026-12-16T19:55:54.205616Z",
+      "finished_at": "2026-12-16T19:55:54.205618Z",
       "message": "Skipped unless --verify is passed.",
       "metrics": {}
     }
   ],
   "observations_after": {
     "live_state_exists": true,
-    "live_state_updated_at": "2026-12-16T09:54:33.199598+00:00",
+    "live_state_updated_at": "2026-12-16T19:55:09.496086+00:00",
     "completed_matches": 104,
     "current_matches": 104,
     "live_matches": 0,
@@ -417,7 +417,7 @@
     "provider_key_configured": false,
     "event_feed_configured": false,
     "sportmonks_configured": false,
-    "generated_at": "2026-12-16T09:55:12.696861Z"
+    "generated_at": "2026-12-16T19:55:54.213462Z"
   },
   "warnings": [
     "No confirmed starters were present in the lineup input",
